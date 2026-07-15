@@ -41,5 +41,3 @@ I am a Software Engineer focused on building clean, efficient, and scalable soft
 ## ⚡ Beyond the Code
 * **On-Campus Leadership:** Experienced in managing high-pressure front-of-house logistics and stakeholder communication, bringing an operations-focused and problem-solving mindset to development teams.
 * **Fun Fact:** If I'm not coding, you can probably find me tinkering with database schemas or exploring system design patterns.
-
-📫 **How to reach me:** [Insert Your LinkedIn Link]
